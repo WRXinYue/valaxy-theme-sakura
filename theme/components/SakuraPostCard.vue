@@ -12,14 +12,14 @@ const props = defineProps<{
 }>()
 
 const themeConfig = useThemeConfig()
-const breakpoints = useBreakpoints(breakpointsTailwind)
+const { md } = useBreakpoints(breakpointsTailwind, { ssrWidth: 0 })
 
 const defaultImage = computed(() => themeConfig.value.postList && resolveImage(themeConfig.value.postList?.defaultImage))
 const cover = computed(() => props.post.cover || defaultImage.value)
 const imageCard = computed(() => themeConfig.value.ui.postList?.image)
 
 const isGroup = computed(() => props.cols > 1)
-const isCol = computed(() => !breakpoints.md.value || isGroup.value) // flex-direction: column;
+const isCol = computed(() => !md.value || isGroup.value) // flex-direction: column;
 </script>
 
 <template>

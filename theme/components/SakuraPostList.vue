@@ -15,7 +15,8 @@ const props = defineProps<{
 
 const themeConfig = useThemeConfig()
 const postsList = usePostList()
-const breakpoints = useBreakpoints(breakpointsTailwind)
+const { sm, md, lg, xl, '2xl': xxl } = useBreakpoints(breakpointsTailwind, { ssrWidth: 0 })
+const breakpoints = { sm, md, lg, xl, '2xl': xxl }
 
 const isImageReversed = computed(() => themeConfig.value.postList?.isImageReversed)
 
