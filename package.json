@@ -17,7 +17,7 @@
     "typecheck": "vue-tsc --noEmit --skipLibCheck",
     "eslint:debug": "eslint --debug .",
     "eslint:inspect": "npx @eslint/config-inspector",
-    "postinstall": "npx simple-git-hooks"
+    "postinstall": "simple-git-hooks"
   },
   "devDependencies": {
     "@antfu/eslint-config": "catalog:",
