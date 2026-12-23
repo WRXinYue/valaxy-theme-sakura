@@ -1,5 +1,11 @@
 .sakura-hero {
+  .hero-style {
+    isolation: isolate;
+  }
+
   .hero-style::before {
+    inset: 0;
+    z-index: 1;
     content: '';
     position: absolute;
     inset: 0;
